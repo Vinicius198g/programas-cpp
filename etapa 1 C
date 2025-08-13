@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main(void){
+    printf("vinícius \n");
+    printf("20\n");
+    printf("Computação\n");
+    
+    int v= 2;
+    int c= 1;
+    
+    for(c=1; c<11; c++){
+        printf("%d\n", v*c);
+    }
+    
+    return 0;
+    
+}
